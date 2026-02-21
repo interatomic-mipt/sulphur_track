@@ -1,0 +1,6 @@
+The files listed below are intended for simulating the high energy implantation process in molecular dynamics using the Neuroevolution  (NEP).  
+The datasets include configurations of bulk S–Si compounds, as well as open Si surfaces with deposited S atoms.
+These configurations were generated both manually and through active learning, and subsequently processed with DFT calculations to obtain accurate reference forces, energies, and stresses for training.  
+
+- **nepSiS.txt** — weights of a trained NEP potential for the S–Si system.  
+- **train_SiS.cfg** — training dataset for S–Si.
